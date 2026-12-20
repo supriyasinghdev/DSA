@@ -1,152 +1,197 @@
 <div align="center">
 
-# <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="32"> &nbsp; DSA Practice
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=DSA%20Practice&fontSize=55&fontAlignY=38&color=gradient&customColorList=6,11,20&fontColor=FFFFFF&animation=twinkling" alt="DSA Practice banner"/>
 
-### Data Structures & Algorithms in C
+# Master the Fundamentals, One Algorithm at a Time
 
 <p>
-  <b>Learn by building.</b> Simple, readable implementations for strong DSA foundations.
+  <b>Clean C implementations</b> for learning Data Structures and Algorithms<br>
+  with clarity, confidence, and consistency.
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Language-C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C language">
-  <img src="https://img.shields.io/badge/Level-Beginner_to_Intermediate-2EA44F?style=for-the-badge" alt="Difficulty">
-  <img src="https://img.shields.io/badge/Status-Growing-FF9800?style=for-the-badge" alt="Status">
+  <a href="#-algorithm-library"><img src="https://img.shields.io/badge/Explore-Algorithms-7C3AED?style=for-the-badge&logo=thealgorithms&logoColor=white" alt="Explore algorithms"></a>
+  <a href="#-quick-start"><img src="https://img.shields.io/badge/Run-Locally-2563EB?style=for-the-badge&logo=gnubash&logoColor=white" alt="Run locally"></a>
+  <a href="#-contributing"><img src="https://img.shields.io/badge/Contribute-Welcome-16A34A?style=for-the-badge&logo=github&logoColor=white" alt="Contribute"></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Language-C-A8B9CC?style=flat-square&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/Level-Beginner%20→%20Advanced-F97316?style=flat-square" alt="Difficulty">
+  <img src="https://img.shields.io/badge/Progress-Active-22C55E?style=flat-square" alt="Active">
+  <img src="https://img.shields.io/github/stars/supriyasinghdev/DSA?style=flat-square&logo=github&color=FACC15" alt="GitHub stars">
 </p>
 
 </div>
 
 ---
 
-## About This Repository
+## Why This Repository?
 
-This repository is my practice workspace for learning **Data Structures and Algorithms** using C.
-The code is kept beginner-friendly, with clear logic and a focus on understanding how algorithms work.
+> A focused collection of DSA solutions designed to make every concept easy to understand, easy to run, and easy to revisit.
 
-<br>
+| `01` Learn | `02` Practice | `03` Improve |
+|:---:|:---:|:---:|
+| Understand algorithm logic through clear, readable C code | Compile the examples and observe how arrays change | Compare approaches, time complexity, and edge cases |
 
-## Algorithm Library
+---
+
+## <span>Algorithm Library</span>
+
+### <span>Sorting</span>
 
 <table>
   <thead>
     <tr>
-      <th align="left">Category</th>
-      <th align="left">Algorithm</th>
-      <th align="center">Average Time</th>
-      <th align="center">Best Case</th>
+      <th>Algorithm</th>
+      <th align="center">Average</th>
+      <th align="center">Best</th>
+      <th align="center">Worst</th>
       <th align="center">Space</th>
-      <th align="left">Source</th>
+      <th align="center">Source</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td rowspan="2"><b>Sorting</b></td>
-      <td>Bubble Sort</td>
+      <td><b>Bubble Sort</b></td>
       <td align="center"><code>O(n²)</code></td>
       <td align="center"><code>O(n)</code></td>
+      <td align="center"><code>O(n²)</code></td>
       <td align="center"><code>O(1)</code></td>
-      <td><a href="./Bubble_sort.c">View code</a></td>
+      <td align="center"><a href="./Bubble_sort.c">Open</a></td>
     </tr>
     <tr>
-      <td>Selection Sort</td>
+      <td><b>Selection Sort</b></td>
+      <td align="center"><code>O(n²)</code></td>
       <td align="center"><code>O(n²)</code></td>
       <td align="center"><code>O(n²)</code></td>
       <td align="center"><code>O(1)</code></td>
-      <td><a href="./Selection_sort.c">View code</a></td>
+      <td align="center"><a href="./Selection_sort.c">Open</a></td>
     </tr>
   </tbody>
 </table>
 
 <br>
 
-## Quick Start
+## <span>Quick Start</span>
 
-Make sure a C compiler such as **GCC** is installed.
+### 1. Clone the repository
 
-### Compile and run Bubble Sort
+```bash
+git clone https://github.com/supriyasinghdev/DSA.git
+cd DSA
+```
+
+### 2. Compile an algorithm
 
 ```bash
 gcc Bubble_sort.c -o Bubble_sort
+```
+
+### 3. Run it
+
+**Linux / macOS**
+
+```bash
 ./Bubble_sort
 ```
 
-### Compile and run Selection Sort
+**Windows PowerShell**
+
+```powershell
+gcc Bubble_sort.c -o Bubble_sort.exe
+.\Bubble_sort.exe
+```
+
+<details>
+<summary><b>Run Selection Sort</b></summary>
 
 ```bash
 gcc Selection_sort.c -o Selection_sort
 ./Selection_sort
 ```
 
-<details>
-<summary><b>Windows (PowerShell)</b></summary>
-
-```powershell
-gcc Bubble_sort.c -o Bubble_sort.exe
-.\Bubble_sort.exe
-
-gcc Selection_sort.c -o Selection_sort.exe
-.\Selection_sort.exe
-```
-
 </details>
 
-<br>
+---
 
-## Example
+## <span>Example Output</span>
 
-Both sorting programs sort the array:
+Both programs begin with:
 
 ```c
-{5, 3, 4, 1, 2}
+int arr[] = {5, 3, 4, 1, 2};
 ```
 
-The result is:
+After sorting:
 
 ```text
 Sorted array: 1 2 3 4 5
 ```
 
-<br>
+<div align="center">
 
-## Repository Structure
+```text
+  5  3  4  1  2
+       ↓  Sorting  ↓
+  1  2  3  4  5
+```
+
+</div>
+
+---
+
+## <span>Project Structure</span>
 
 ```text
 DSA/
-├── Bubble_sort.c
-├── Selection_sort.c
-├── Bubble_sort.exe
-├── Selection_sort.exe
-└── README.md
+│
+├── Bubble_sort.c          # Bubble Sort implementation
+├── Bubble_sort.exe        # Windows executable
+├── Selection_sort.c       # Selection Sort implementation
+├── Selection_sort.exe     # Windows executable
+└── README.md              # Project documentation
 ```
 
-<br>
+---
 
-## Learning Goals
+## <span>Learning Roadmap</span>
 
-- Understand fundamental sorting algorithms
-- Improve problem-solving and logical thinking
-- Practice clean C programming
-- Build a strong foundation for technical interviews
+- [x] Learn basic C syntax
+- [x] Implement Bubble Sort
+- [x] Implement Selection Sort
+- [ ] Add Insertion Sort
+- [ ] Add Merge Sort
+- [ ] Add Quick Sort
+- [ ] Add searching algorithms
+- [ ] Add common DSA problem solutions
 
-<br>
+---
 
-## Contributing
+## <span>Contributing</span>
 
-Suggestions and improvements are welcome.
+Have a better implementation or a new algorithm to share?
 
 ```bash
-git checkout -b feature/new-algorithm
+git checkout -b feature/your-algorithm
 git add .
-git commit -m "Add new algorithm"
-git push origin feature/new-algorithm
+git commit -m "Add: your algorithm"
+git push origin feature/your-algorithm
 ```
 
-<br>
+Open a pull request and describe what you changed.
+
+---
 
 <div align="center">
 
-**<a href="https://github.com/supriyasinghdev/DSA">Star the repository</a> if you find it useful**
+<h3> Keep learning. Keep building. Keep growing.</h3>
 
-Made with curiosity and C
+<p>
+  If this repository helps you, consider giving it a
+  <a href="https://github.com/supriyasinghdev/DSA">star</a>.
+</p>
+
+<sub>Made with C, curiosity, and consistency.</sub>
 
 </div>
